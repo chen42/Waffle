@@ -11326,7 +11326,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 205.74 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -11650,7 +11650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 270.51 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -11998,7 +11998,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 205.74 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -13491,7 +13491,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 303.53 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -13571,7 +13571,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 238.76 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -15054,7 +15054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 303.53 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -16184,7 +16184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 270.51 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -16690,7 +16690,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 238.76 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -17200,7 +17200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 335.28 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -17848,7 +17848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 335.28 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -17928,7 +17928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 270.51 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -18282,7 +18282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 303.53 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -19317,7 +19317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 238.76 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -19699,7 +19699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 335.28 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -19779,7 +19779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 335.28 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -20285,7 +20285,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 335.28 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -20645,7 +20645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 205.74 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -21469,7 +21469,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 303.53 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -21549,7 +21549,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 270.51 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -21897,7 +21897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 205.74 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -22213,7 +22213,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 238.76 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -22293,7 +22293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 303.53 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -22813,7 +22813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 172.72 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -23020,7 +23020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 172.72 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -23227,7 +23227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 172.72 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -23434,7 +23434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "keyswitches:Kailh_socket_PG1350_optional_reversible"
+		(property "Footprint" "waffle:SW_Hotswap_Kailh_Choc_V2_1.00u"
 			(at 172.72 238.76 0)
 			(hide yes)
 			(show_name no)

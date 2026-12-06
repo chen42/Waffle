@@ -1,5 +1,5 @@
 // Waffle Split Keyboard - Low-Profile Sculpted & Tented Case
-// Parametric OpenSCAD model for 6-column + 2-thumb Choc PG1350 layout.
+// Parametric OpenSCAD model for 6-column + 2-thumb Kailh Choc V2 (PG1353) layout.
 // Case cavity conforms directly to the tightly sculpted 24-segment PCB outline
 // (hugs all 6 key columns top and bottom, angled outside SW24, with SW22/U2 moved
 // above Col 4 and U1 battery JST tucked between SW19/SW20/SW24).
@@ -20,10 +20,10 @@ $fn = 48;
 
 // --- Dimensions (mm) ---
 pitch = 19.05;
-choc_cutout = 13.85;       // Kailh Choc PG1350 snap-in cutout
+choc_cutout = 13.85;       // Kailh Choc V2 (PG1353) snap-in cutout (13.8 mm nominal + 0.05 mm print clearance)
 pcb_clearance = 0.35;      // Tight radial clearance between PCB Edge.Cuts and inner case wall
 wall_t = 1.8;              // Sleek perimeter wall thickness
-plate_t = 1.5;             // Switch plate thickness (Choc low-profile)
+plate_t = 1.3;             // Switch plate thickness (1.2-1.3 mm for Choc V2 clip engagement)
 bottom_floor_t = 1.6;      // Bottom case floor thickness at outside edge
 cavity_h = 4.2;            // Internal height for 1.0mm PCB + Choc sockets + LiPo
 top_wall_h = 3.2;          // Top shell skirt height
@@ -114,12 +114,12 @@ left_magnets_pcb = [
 magnet_floor_depth = 1.75; // Recessed downward from cavity floor into tented bottom wedge
 
 // Recessed flat-bottom LiPo battery bay in the deep inner tenting wedge (KiCad PCB coords)
-// Sized 35.0 x 45.0 mm (X=150.0..185.0, Y=62.0..107.0) with a 1.4 mm solid desk floor,
-// giving 9.2..11.7 mm vertical clearance under the PCB. Fits SparkFun PRT-13854 (43x34x6.2),
-// 603040 (40x30x6.0), and Adafruit 1578 (36x29x4.8) with a cable channel to U1.
-battery_bay_center_pcb = [167.5, 84.5];
+// Sized 35.0 x 52.0 mm (X=150.0..185.0, Y=59.0..111.0) with a 1.4 mm solid desk floor,
+// giving 9.2..11.7 mm vertical clearance under the PCB. Fits Typeractive 750 mAh (403450:
+// 50x34x4.0), SparkFun PRT-13854 (43x34x6.2), 603040 (40x30x6.0), and Adafruit 1578 (36x29x4.8).
+battery_bay_center_pcb = [167.5, 85.0];
 battery_bay_w = 35.0;
-battery_bay_l = 45.0;
+battery_bay_l = 52.0;
 battery_floor_z = 1.4; // Solid desk floor thickness under the battery bay (world Z)
 
 // Module bay openings (KiCad PCB coordinates)
@@ -185,7 +185,7 @@ module top_case_half(is_right=false) {
                 }
             }
         }
-        // 26 Kailh Choc PG1350 switch cutouts
+        // 26 Kailh Choc V2 (PG1353) switch cutouts
         for (k = left_keys_pcb) {
             p = to_cad([k[0], k[1]]);
             translate([p[0], p[1], top_wall_h + plate_t/2])
@@ -295,17 +295,17 @@ module bottom_case_half(is_right=false) {
     }
 }
 
-// --- Battery pack visualization (SparkFun PRT-13854: 34 x 43 x 6.2 mm LiPo pouch) ---
+// --- Battery pack visualization (Typeractive 750 mAh 403450: 34 x 50 x 4.0 mm LiPo pouch) ---
 module battery_pack_half(is_right=false) {
     mirror([is_right ? 1 : 0, 0, 0]) {
         bp = to_cad(battery_bay_center_pcb);
         color("LightGray")
-        translate([bp[0] - 17.0, bp[1] - 21.5, battery_floor_z + 0.2])
-            cube([34.0, 43.0, 6.2]);
+        translate([bp[0] - 17.0, bp[1] - 25.0, battery_floor_z + 0.2])
+            cube([34.0, 50.0, 4.0]);
         // Yellow Kapton tape strip across PCM end
         color("Gold")
-        translate([bp[0] - 17.0, bp[1] - 21.5, battery_floor_z + 0.2])
-            cube([34.0, 5.0, 6.3]);
+        translate([bp[0] - 17.0, bp[1] - 25.0, battery_floor_z + 0.2])
+            cube([34.0, 5.0, 4.1]);
     }
 }
 
@@ -352,7 +352,7 @@ module pcb_half(is_right=false) {
         color("DimGray")
         translate([u4p[0] - 8.3, u4p[1] - 11.0, 1.0])
             cube([16.6, 22.0, 2.2]);
-        // 26 Kailh Choc switches
+        // 26 Kailh Choc V2 (PG1353) switches
         for (k = left_keys_pcb) {
             p = to_cad([k[0], k[1]]);
             color("DarkSlateGray")

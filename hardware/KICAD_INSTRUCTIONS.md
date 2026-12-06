@@ -1,19 +1,30 @@
-# KiCad Instructions for the 6-Column PCB Modification
+# KiCad Instructions for Waffle PCB Modifications
 
-This guide documents the outer-column addition made to `hardware/waffle_left/` and `hardware/waffle_right/`, and lists the manual steps to complete in KiCad 10 before ordering PCBs.
+This guide documents the 6-column expansion and Kailh Choc V2 (`PG1353`) migration made to `hardware/waffle_left/` and `hardware/waffle_right/`, and lists the manual steps to complete in KiCad 10 before ordering PCBs.
 
 ## Summary of Automated Changes
 
-Four Kailh Choc PG1350 switches (`SW26` to `SW29`) were added to the outer edge of each half in both the schematic (`.kicad_sch`) and PCB (`.kicad_pcb`):
-
-- **Horizontal pitch**: 19.05 mm outside the existing outer column (`C0`).
-  - Left half: `X = 60.55 mm` (`C0` is at `79.60 mm`).
-  - Right half: `X = 189.35262 mm` (`C0` is at `170.30262 mm`).
-- **Vertical stagger**: 1.0 mm lower (`+1.0 mm` in KiCad Y) than `C0`.
-  - Both halves: `Y = 66.6875, 85.7375, 104.7875, 123.8375 mm`.
-- **Board outline and GND pour**: `Edge.Cuts` was sculpted into a tight 24-segment key-hugging ergonomic contour on both halves (hugging `Col 5` through `Col 4`, angled outside `SW24`). To achieve this compact contour, the power/charger cluster (`SW22`, `U2`, `R5`, `R7`, `R8`, `C3`) was relocated to the top of `Col 4` (`X = 148–163, Y = 46–50 mm` left, mirrored right), the battery JST connector (`U1`) was tucked into the open space between `SW19`/`SW20`/`SW24` (`146.5, 122.5 mm`), and the outer edge M3 holes were replaced by 6 interior inter-switch M3 holes. Out-of-bounds copper segments and vias from the relocated power/battery parts were removed cleanly for re-routing in KiCad.
-- **Ergonomic thumb keys**: `SW24` is rotated 5 degrees (`-5` on left, `+5` on right) and `SW25` is shifted 0.8 mm outward and rotated 6 degrees (`-6` on left, `+6` on right) to preserve ~2.13 mm keycap spacing (~1.63 mm for 18 x 17 mm caps). Local pad-jumper segments on `SW24` and `SW25` were transformed to match.
-- **UUID linkage**: Each new switch symbol UUID in `.kicad_sch` matches the footprint `(path "/<uuid>")` in `.kicad_pcb`.
+1. **Kailh Choc V2 (`PG1353`) Footprint Migration**:
+   - Added a local KiCad 10 footprint library at `hardware/waffle.pretty/SW_Hotswap_Kailh_Choc_V2_1.00u.kicad_mod` (converted from the official `kiswitch/keyswitch-kicad-library` Choc V2 hotswap footprint) and registered `"waffle"` in both `hardware/waffle_left/fp-lib-table` and `hardware/waffle_right/fp-lib-table`.
+   - Replaced all 26 `SW_Push` footprints per half (`SW1` to `SW20`, `SW24` to `SW29`) in both `.kicad_sch` and `.kicad_pcb` from `keyswitches:Kailh_socket_PG1350_optional_reversible` to `waffle:SW_Hotswap_Kailh_Choc_V2_1.00u`.
+   - Key mechanical/pad changes:
+     - Center stem hole enlarged from `3.429 mm` to **`5.05 mm`** NPTH at `(0, 0)`.
+     - Single Choc V2 alignment peg hole **`1.60 mm`** NPTH added at **`(-5.0, +5.15)`** (replacing the two `±5.5, 0` Choc V1 holes).
+     - Uses the same Kailh Choc hotswap socket (`CPG135001S30`) on `B.Cu`: Pad `"1"` (`GND`) at `(-3.5, -6.0)` and Pad `"2"` (`SW_R*C*`) at `(+8.5, -3.8)` with `3.05 mm` pin NPTH holes at `(0, -5.9)` and `(+5.0, -3.8)`.
+   - Copper cleanup for DRC compliance (`min_hole_clearance = 0.25 mm`):
+     - Snapped surviving `B.Cu` endpoints from old Choc V1 pad centers (`(-3.275, -5.95)` / `(+8.275, -3.75)`) to the new Choc V2 pad centers (`(-3.5, -6.0)` / `(+8.5, -3.8)`).
+     - Removed all copper segments and vias colliding with the new `5.05 mm` center holes, `1.60 mm` peg holes, or `3.05 mm` socket pin holes, pruned dead-end stubs from the removed reversible `F.Cu`/THT pads, and inserted `0.55 / 0.30 mm` bridge vias where surviving `F.Cu` and `B.Cu` traces met at safe open-space old THT coordinates.
+     - Cleared stale Choc V1 `GND` zone fills (`filled_polygon`) so KiCad generates fresh pours around the larger `5.05 mm` and `1.60 mm` holes when you press `B`.
+2. **Outer 6th Column (`SW26` to `SW29`)**:
+   - Four switches (`SW26` to `SW29`) were added to the outer edge of each half in both the schematic (`.kicad_sch`) and PCB (`.kicad_pcb`):
+   - **Horizontal pitch**: 19.05 mm outside the existing outer column (`C0`).
+     - Left half: `X = 60.55 mm` (`C0` is at `79.60 mm`).
+     - Right half: `X = 189.35262 mm` (`C0` is at `170.30262 mm`).
+   - **Vertical stagger**: 1.0 mm lower (`+1.0 mm` in KiCad Y) than `C0`.
+     - Both halves: `Y = 66.6875, 85.7375, 104.7875, 123.8375 mm`.
+   - **Board outline and GND pour**: `Edge.Cuts` was sculpted into a tight 24-segment key-hugging ergonomic contour on both halves (hugging `Col 5` through `Col 4`, angled outside `SW24`). The power/charger cluster (`SW22`, `U2`, `R5`, `R7`, `R8`, `C3`) sits at the top of `Col 4` (`X = 148 to 163, Y = 46 to 50 mm` left, mirrored right), the battery JST connector (`U1`) sits between `SW19`/`SW20`/`SW24` (`146.5, 122.5 mm`), and 6 interior inter-switch M3 mounting holes replace the old edge holes.
+   - **Ergonomic thumb keys**: `SW24` is rotated 5 degrees (`-5` on left, `+5` on right) and `SW25` is shifted 0.8 mm outward and rotated 6 degrees (`-6` on left, `+6` on right).
+   - **UUID linkage**: Every switch symbol UUID in `.kicad_sch` matches the footprint `(path "/<uuid>")` in `.kicad_pcb`.
 
 ## MCU Pin Assignments (`U4`, Holyiot 20046 / nRF5340)
 
@@ -43,14 +54,16 @@ Repeat the steps below for both `hardware/waffle_left/waffle_left.kicad_pro` and
 3. **Sync schematic to PCB**:
    - Open the `.kicad_pcb` file in KiCad 10 PCB Editor.
    - Run **Tools -> Update PCB from Schematic (F8)** (with *Re-link footprints to schematic symbols based on their reference designators* unchecked) to verify KiCad reports zero unexpected footprint removals or net mismatches.
-4. **Route the 4 new switch traces and re-route relocated power/battery parts**:
-   - Route `SW_R0C5`, `SW_R1C5`, `SW_R2C5`, and `SW_R3C5` from pad `"2"` of `SW26` to `SW29` to the corresponding through-hole inner pads on `U4`.
-   - Re-route the relocated power/charger/battery nets (`VBATT`, `BATT_CHRG`, `BATT_SENSE`, `VBUS_SYS`, `VSYS`, `RESET`, `Net-(SW22-Pad2)`, `Net-(U2-PROG)`, plus any trimmed `USB_D+`/`USB_D-`/`SW_R3C0` segments shown in the ratsnest) to the new positions of `SW22`/`U2`/`R5`/`R7`/`R8`/`C3` (top of `Col 4`) and `U1` (between `SW19`/`SW20`/`SW24`).
-   - Verify the feeding traces into the rotated `SW24` (`SW_R4C3`) and `SW25` (`SW_R4C4`) thumb keys and reconnect any short segment endpoints if DRC flags a disconnect.
-   - Pad `"1"` of each new switch connects to the `GND` copper pour once zones are refilled (add stitching vias if needed).
-   - If you also want the PCB outline itself to match the contoured case shape in `hardware/case/`, trim the unused top-outer and bottom-middle `Edge.Cuts` corners after routing and verify clearance to all tracks and mounting holes.
-5. **Refill copper zones**:
-   - Press `B` (**Edit -> Fill All Zones**) so the `GND` pour extends into the new 19.05 mm outer strip.
+4. **Review completed Choc V2 routing**:
+   - All signal and `GND` nets (all 26 switches per half, `USB_D+`/`USB_D-`, `USB_DETECT`, `RESET`, `VSYS`, `VSWD`, `BATT_SENSE`, `Net-(SW22-Pad2)`, and all `GND` planes/pads) are routed around the `5.05 mm` center and `1.60 mm` peg holes, with `F.Cu`/`B.Cu` `GND` zones refilled and saved.
+   - Verified with `kicad-cli pcb drc --refill-zones`: `0` unconnected items, `0` shorts, `0` solder-mask bridges, and `0` hole-clearance violations on both `waffle_left.kicad_pcb` and `waffle_right.kicad_pcb`.
+5. **Order Single-Sided Economic PCBA from JLCPCB**:
+   - Pre-generated production files are ready in `hardware/waffle_left/production/` and `hardware/waffle_right/production/`:
+     - Gerber + separate PTH/NPTH drill zip: `waffle_left.zip` / `waffle_right.zip`
+     - Single-sided Top (`F.Cu`) BOM: `bom_jlcpcb_front.csv` (13 unique LCSC parts, 25 placements per half)
+     - Single-sided Top (`F.Cu`) CPL: `cpl_jlcpcb_front.csv`
+   - Choose **PCB Thickness: `1.0 mm`**, **Economic PCBA -> Top Side only**, and visually check component rotation in JLCPCB's 3D/2D Placement Preview (`USB1`, `U2`, `U3`, `D1`, `D2`, `D3`, `Q1`, `SW21`, `J2`, `J3`) before paying.
+   - Hand-solder the back-side Choc hotswap sockets (`C5333465`), `U4` (Holyiot 20046), `SW22` (`C20611678`), and `U1` (`C157932`) after arrival.
 6. **Run Design Rules Checker (DRC)**:
    - Run **Inspect -> Design Rules Checker (DRC)**.
    - Check clearance around the 4 converted through-hole pads on `U4` (`0.85 x 1.2 mm`, `0.6 mm` drill) and all newly routed tracks.
