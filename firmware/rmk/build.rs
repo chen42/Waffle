@@ -1,4 +1,4 @@
-//! Build script for Walarc RMK firmware: embeds memory.x and generates Vial config constants.
+//! Build script for Waffle RMK firmware: embeds memory.x and generates Vial config constants.
 
 use std::fs::File;
 use std::io::{Read, Write};

@@ -1,6 +1,6 @@
 # KiCad Instructions for the 6-Column PCB Modification
 
-This guide documents the outer-column addition made to `hardware/walarc_left/` and `hardware/walarc_right/`, and lists the manual steps to complete in KiCad 10 before ordering PCBs.
+This guide documents the outer-column addition made to `hardware/waffle_left/` and `hardware/waffle_right/`, and lists the manual steps to complete in KiCad 10 before ordering PCBs.
 
 ## Summary of Automated Changes
 
@@ -11,7 +11,8 @@ Four Kailh Choc PG1350 switches (`SW26` to `SW29`) were added to the outer edge 
   - Right half: `X = 189.35262 mm` (`C0` is at `170.30262 mm`).
 - **Vertical stagger**: 1.0 mm lower (`+1.0 mm` in KiCad Y) than `C0`.
   - Both halves: `Y = 66.6875, 85.7375, 104.7875, 123.8375 mm`.
-- **Board outline and GND pour**: `Edge.Cuts` and the top-level copper zone polygon were extended outward by 19.05 mm on each half (total PCB width increased from 114.75 mm to 133.80 mm).
+- **Board outline and GND pour**: `Edge.Cuts` was sculpted into a tight 24-segment key-hugging ergonomic contour on both halves (hugging `Col 5` through `Col 4`, angled outside `SW24`). To achieve this compact contour, the power/charger cluster (`SW22`, `U2`, `R5`, `R7`, `R8`, `C3`) was relocated to the top of `Col 4` (`X = 148–163, Y = 46–50 mm` left, mirrored right), the battery JST connector (`U1`) was tucked into the open space between `SW19`/`SW20`/`SW24` (`146.5, 122.5 mm`), and the outer edge M3 holes were replaced by 6 interior inter-switch M3 holes. Out-of-bounds copper segments and vias from the relocated power/battery parts were removed cleanly for re-routing in KiCad.
+- **Ergonomic thumb keys**: `SW24` is rotated 5 degrees (`-5` on left, `+5` on right) and `SW25` is shifted 0.8 mm outward and rotated 6 degrees (`-6` on left, `+6` on right) to preserve ~2.13 mm keycap spacing (~1.63 mm for 18 x 17 mm caps). Local pad-jumper segments on `SW24` and `SW25` were transformed to match.
 - **UUID linkage**: Each new switch symbol UUID in `.kicad_sch` matches the footprint `(path "/<uuid>")` in `.kicad_pcb`.
 
 ## MCU Pin Assignments (`U4`, Holyiot 20046 / nRF5340)
@@ -29,7 +30,7 @@ Pad `"1"` of each new switch is connected to `GND`; pad `"2"` is connected to it
 
 ## Required Manual Steps in KiCad 10
 
-Repeat the steps below for both `hardware/walarc_left/walarc_left.kicad_pro` and `hardware/walarc_right/walarc_right.kicad_pro`:
+Repeat the steps below for both `hardware/waffle_left/waffle_left.kicad_pro` and `hardware/waffle_right/waffle_right.kicad_pro`:
 
 1. **Initialize the KiCad asset submodule (if not already present)**:
    ```bash
@@ -42,8 +43,10 @@ Repeat the steps below for both `hardware/walarc_left/walarc_left.kicad_pro` and
 3. **Sync schematic to PCB**:
    - Open the `.kicad_pcb` file in KiCad 10 PCB Editor.
    - Run **Tools -> Update PCB from Schematic (F8)** (with *Re-link footprints to schematic symbols based on their reference designators* unchecked) to verify KiCad reports zero unexpected footprint removals or net mismatches.
-4. **Route the 4 new switch traces**:
+4. **Route the 4 new switch traces and re-route relocated power/battery parts**:
    - Route `SW_R0C5`, `SW_R1C5`, `SW_R2C5`, and `SW_R3C5` from pad `"2"` of `SW26` to `SW29` to the corresponding through-hole inner pads on `U4`.
+   - Re-route the relocated power/charger/battery nets (`VBATT`, `BATT_CHRG`, `BATT_SENSE`, `VBUS_SYS`, `VSYS`, `RESET`, `Net-(SW22-Pad2)`, `Net-(U2-PROG)`, plus any trimmed `USB_D+`/`USB_D-`/`SW_R3C0` segments shown in the ratsnest) to the new positions of `SW22`/`U2`/`R5`/`R7`/`R8`/`C3` (top of `Col 4`) and `U1` (between `SW19`/`SW20`/`SW24`).
+   - Verify the feeding traces into the rotated `SW24` (`SW_R4C3`) and `SW25` (`SW_R4C4`) thumb keys and reconnect any short segment endpoints if DRC flags a disconnect.
    - Pad `"1"` of each new switch connects to the `GND` copper pour once zones are refilled (add stitching vias if needed).
    - If you also want the PCB outline itself to match the contoured case shape in `hardware/case/`, trim the unused top-outer and bottom-middle `Edge.Cuts` corners after routing and verify clearance to all tracks and mounting holes.
 5. **Refill copper zones**:

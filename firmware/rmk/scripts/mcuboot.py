@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Convert an ARM Cortex-M ELF linked at 0x00010200 into an MCUboot-wrapped image (.signed.bin)
-with magic 0x96f3b83d, 0x200 header size, and SHA256 TLV trailer for Walarc Bootloader (smpmgr).
+with magic 0x96f3b83d, 0x200 header size, and SHA256 TLV trailer for Waffle Bootloader (smpmgr).
 """
 
 import hashlib

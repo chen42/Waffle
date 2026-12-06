@@ -1,6 +1,6 @@
-# Walarc LP — RMK Firmware (Nordic nRF5340 / Holyiot 20046)
+# Waffle LP — RMK Firmware (Nordic nRF5340 / Holyiot 20046)
 
-Rust-based split keyboard firmware for the **Walarc Low-Profile** 44-key (5×10) split keyboard using [RMK](https://github.com/rmk-rs/rmk), `embassy-nrf` (`nrf5340-app-s`), and `trouble-host`.
+Rust-based split keyboard firmware for the **Waffle Low-Profile** 44-key (5×10) split keyboard using [RMK](https://github.com/rmk-rs/rmk), `embassy-nrf` (`nrf5340-app-s`), and `trouble-host`.
 
 ---
 
@@ -72,7 +72,7 @@ Rust-based split keyboard firmware for the **Walarc Low-Profile** 44-key (5×10)
 
 ## Building & Flashing (MCUboot over USB)
 
-The firmware is linked for Walarc's MCUboot `slot0` partition (`0x0001_0200`, after the `0x200`-byte MCUboot header at `0x0001_0000`) so you can keep using the existing **Walarc Bootloader** (`smpmgr` over `/dev/ttyACM0`) without needing SWD wires.
+The firmware is linked for Waffle's MCUboot `slot0` partition (`0x0001_0200`, after the `0x200`-byte MCUboot header at `0x0001_0000`) so you can keep using the existing **Waffle Bootloader** (`smpmgr` over `/dev/ttyACM0`) without needing SWD wires.
 
 ### 1. Enter the Nix DevShell
 ```bash
@@ -80,7 +80,7 @@ nix develop
 ```
 
 ### 2. Build & Flash via `cargo run` (or `smpmgr` directly)
-Put the half you want to flash into MCUboot bootloader mode (press the physical Reset button `SW21` while plugged into USB so `Walarc Bootloader` enumerates on `/dev/ttyACM0`), then run:
+Put the half you want to flash into MCUboot bootloader mode (press the physical Reset button `SW21` while plugged into USB so `Waffle Bootloader` enumerates on `/dev/ttyACM0`), then run:
 
 ```bash
 # Flash Right Half (Peripheral):

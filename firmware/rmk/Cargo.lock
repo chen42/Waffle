@@ -2346,7 +2346,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "walarc-rmk"
+name = "waffle-rmk"
 version = "0.1.0"
 dependencies = [
  "bt-hci",

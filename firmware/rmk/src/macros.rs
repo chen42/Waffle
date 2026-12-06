@@ -1,4 +1,4 @@
-//! Hardware initialization and direct-pin matrix configuration macros for Walarc (nRF5340).
+//! Hardware initialization and direct-pin matrix configuration macros for Waffle (nRF5340).
 
 /// Convert a 2D array of optional nRF GPIO peripherals into a 2D array of `Option<Input>` pins
 /// configured with internal pull-up resistors (active-low direct switch matrix).
@@ -42,7 +42,7 @@ pub fn init_nrf5340_peripherals() -> embassy_nrf::Peripherals {
     pac::CACHE.enable().write(|w| w.set_enable(true));
 
     // Configure 32 MHz HFXO internal load capacitors to 15.5 pF (HFXO_CAP_VAL_X2 = 31)
-    // using factory calibration from FICR.XOSC32MTRIM (per nRF5340 PS & walarc.dtsi).
+    // using factory calibration from FICR.XOSC32MTRIM (per nRF5340 PS & waffle.dtsi).
     let xosc32mtrim = pac::FICR.xosc32mtrim().read();
     let slope_raw = xosc32mtrim.slope() as i32;
     // Sign-extend 5-bit two's complement slope

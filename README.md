@@ -4,31 +4,36 @@ Waffle is a split keyboard project with a low-profile design for easy carry, ada
 
 ![Waffle 6-Column Contoured Layout](hardware/layout.svg)
 
+![Waffle Side View with 10 mm Tenting](hardware/side_view.svg)
+
 ## Key Modifications from Walarc
 
 - **Extra outer column**: Added 1 extra 4-key column (`SW26` to `SW29`) to the outside of each half (26 keys per half, 52 keys total), spaced at 19.05 mm pitch and positioned 1.0 mm lower than the adjacent column.
-- **Contoured low-profile case**: Replaced the flat rectangular top and bottom case edges with a contoured silhouette (`hardware/case/waffle_case.scad` and exported STLs) that follows the column stagger of the keys for a smaller footprint and easier portability.
+- **Ergonomic thumb keys**: Rotated `SW24` by 5 degrees and `SW25` by 6 degrees outward, with `SW25` shifted 0.8 mm outward to preserve keycap spacing, and matched the contoured case bottom edge to the thumb key angles.
+- **Contoured low-profile tented case**: Replaced the flat rectangular top and bottom case edges with a sculpted silhouette (`hardware/case/waffle_case.scad` and exported STLs) that follows the column stagger of the keys, angled outside `SW24`, with built-in 10 mm inner-edge tenting, 4 under-PCB circular magnets (K&J Magnetics `D31-N52`, `3/16" × 1/16"`), and a recessed `35 × 45 mm` LiPo battery bay inside the tenting wedge (fits `603040`, Adafruit `1578`, and SparkFun `PRT-13854`).
 - **Module plan**:
-  - **Left side**: Changing the left module bay to a clickable volume knob (turn for volume, click for mute/unmute).
-  - **Right side**: Keeping the capacitive trackpad (`MTCH6102`, `hardware/walarc_module_trackpad/`).
+  - **Both sides (upper bay, `J2`)**: Keeping the low-power LCD module (`hardware/waffle_module_lcd/`) from the original Walarc design on both left and right halves.
+  - **Left side (lower bay, at `SW20` level)**: Clickable volume knob (turn for volume, click for mute/unmute).
+  - **Right side (lower bay, `J3`)**: Keeping the capacitive trackpad (`MTCH6102`, `hardware/waffle_module_trackpad/`).
 
 ## Hardware and KiCad Files
 
 - **PCBs and schematics (KiCad 10)**:
-  - Left half: [hardware/walarc_left/](hardware/walarc_left)
-  - Right half: [hardware/walarc_right/](hardware/walarc_right)
-  - Trackpad module: [hardware/walarc_module_trackpad/](hardware/walarc_module_trackpad)
+  - Left half: [hardware/waffle_left/](hardware/waffle_left)
+  - Right half: [hardware/waffle_right/](hardware/waffle_right)
+  - LCD module: [hardware/waffle_module_lcd/](hardware/waffle_module_lcd)
+  - Trackpad module: [hardware/waffle_module_trackpad/](hardware/waffle_module_trackpad)
   - Remaining routing, zone refill, and DRC checklist: [hardware/KICAD_INSTRUCTIONS.md](hardware/KICAD_INSTRUCTIONS.md)
 - **Contoured case (OpenSCAD + STL)**: [hardware/case/waffle_case.scad](hardware/case/waffle_case.scad) (`left_top_case.stl`, `left_bottom_case.stl`, `right_top_case.stl`, `right_bottom_case.stl`)
 - **Original 5-column Walarc CNC STEP files**: [hardware/order/](hardware/order)
-- **Layout diagram**: [hardware/layout.svg](hardware/layout.svg)
+- **Layout diagrams**: [hardware/layout.svg](hardware/layout.svg) and [hardware/side_view.svg](hardware/side_view.svg)
 
 ## Design Goals
 
 - Low-profile split keyboard for easy carry
 - Contoured top and bottom case profiles that hug the key columns rather than using a flat rectangular outline
 - Hand-solderable components (no QFN, WLCSP, or LGA pads; inner MCU GPIOs used for the extra column are converted to through-hole pads for soldering from the back)
-- Modular inner bays: clickable volume knob (mute/unmute) on the left half and MTCH6102 capacitive trackpad on the right half
+- Modular inner bays: low-power LCD (`waffle_module_lcd`) in the upper bay on both halves, clickable volume knob (mute/unmute) at `SW20` level on the left half, and MTCH6102 capacitive trackpad on the right half
 - Magnets to hold the two halves together for transport
 
 ## Core Components

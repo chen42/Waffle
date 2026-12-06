@@ -1,8 +1,8 @@
 [package]
-name = "walarc-rmk"
+name = "waffle-rmk"
 version = "0.1.0"
 authors = ["HalFrgrd"]
-description = "Walarc Low-Profile Split Keyboard Firmware (RMK / nRF5340)"
+description = "Waffle Low-Profile Split Keyboard Firmware (RMK / nRF5340)"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 

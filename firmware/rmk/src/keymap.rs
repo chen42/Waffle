@@ -1,5 +1,5 @@
-//! Walarc 44-key (5x10) split keymap, combos, forks, and behavior configuration for RMK.
-//! Ported from `firmware/zmk/config/walarc.keymap`.
+//! Waffle 44-key (5x10) split keymap, combos, forks, and behavior configuration for RMK.
+//! Ported from `firmware/zmk/config/waffle.keymap`.
 
 use embassy_time::Duration;
 use rmk::config::{
@@ -77,7 +77,7 @@ pub const fn get_default_keymap() -> [[[KeyAction; COL]; ROW]; NUM_LAYER] {
     ]
 }
 
-/// Build the complete Walarc `BehaviorConfig` (10 combos, `secdOrAdj` fork, `hm` hold-tap, sticky modifiers).
+/// Build the complete Waffle `BehaviorConfig` (10 combos, `secdOrAdj` fork, `hm` hold-tap, sticky modifiers).
 pub fn get_behavior_config() -> BehaviorConfig {
     let mut combos: [Option<Combo>; COMBO_MAX_NUM] = core::array::from_fn(|_| None);
 

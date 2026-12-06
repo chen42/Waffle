@@ -54,7 +54,7 @@ fn init_adc(adc_pin: AnyInput, adc: Peri<'static, SAADC>) -> Saadc<'static, 1> {
 
 #[embassy_executor::main]
 async fn main(_spawner: Spawner) {
-    info!("Starting Walarc RMK Central (Left Half, nRF5340)");
+    info!("Starting Waffle RMK Central (Left Half, nRF5340)");
 
     // 1. Initialize nRF5340 Application Core clocks (32MHz HFXO w/ 15.5pF internal caps + RC LFCLK) & DCDC (3.0V HV)
     let p = macros::init_nrf5340_peripherals();
@@ -92,8 +92,8 @@ async fn main(_spawner: Spawner) {
     let keyboard_device_config = DeviceConfig {
         vid: 0x1d50,
         pid: 0x615e,
-        manufacturer: "Walarc",
-        product_name: "Walarc",
+        manufacturer: "Waffle",
+        product_name: "Waffle",
         ..DeviceConfig::default()
     };
     let vial_config = VialConfig::new(VIAL_KEYBOARD_ID, VIAL_KEYBOARD_DEF, &[(0, 0), (0, 4)]);

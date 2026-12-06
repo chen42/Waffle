@@ -42,7 +42,7 @@ fn init_adc(adc_pin: AnyInput, adc: Peri<'static, SAADC>) -> Saadc<'static, 1> {
 
 #[embassy_executor::main]
 async fn main(_spawner: Spawner) {
-    info!("Starting Walarc RMK Peripheral (Right Half, nRF5340)");
+    info!("Starting Waffle RMK Peripheral (Right Half, nRF5340)");
 
     // 1. Initialize nRF5340 Application Core clocks (32MHz HFXO w/ 15.5pF internal caps + RC LFCLK) & DCDC (3.0V HV)
     let p = macros::init_nrf5340_peripherals();

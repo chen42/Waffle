@@ -31,13 +31,19 @@
 
   <!-- Header -->
   <text x="520.8" y="30" fill="#f8fafc" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0.4">Waffle Split Keyboard: 6-Column Low-Profile Contoured Layout</text>
-  <text x="520.8" y="50" fill="#94a3b8" font-size="11.5" text-anchor="middle">52 Kailh Choc PG1350 Keys (19.05 mm pitch) · Outer Column +1.0 mm Lower · Left Clickable Volume Knob · Right Trackpad</text>
+  <text x="520.8" y="50" fill="#94a3b8" font-size="11.5" text-anchor="middle">52 Kailh Choc PG1350 Keys (19.05 mm pitch) · Outer Col +1.0 mm Lower · Thumb 5°/6° · Dual LCDs · Left Knob (SW20 level) · Right Trackpad</text>
 
   <!-- LEFT HALF -->
-  <path d="M 44.80,151.00 Q 44.80,141.40 54.40,141.40 L 108.16,141.40 Q 109.60,141.40 109.60,139.96 L 109.60,139.64 Q 109.60,138.20 111.04,138.20 L 160.96,138.20 Q 170.56,138.20 170.56,128.60 L 170.56,117.32 Q 170.56,107.72 180.16,107.72 L 224.66,107.72 Q 231.52,107.72 231.52,100.86 L 231.52,99.34 Q 231.52,92.48 238.38,92.48 L 282.88,92.48 Q 292.48,92.48 302.08,92.53 L 346.73,92.76 Q 353.44,92.80 353.44,99.51 L 353.44,101.01 Q 353.44,107.72 360.15,107.72 L 407.69,107.72 Q 414.40,107.72 414.40,101.01 L 414.40,99.51 Q 414.40,92.80 421.11,92.80 L 469.60,92.80 Q 479.20,92.80 479.20,102.40 L 479.20,409.16 Q 479.20,418.76 469.60,418.76 L 363.04,418.76 Q 353.44,418.76 353.44,409.16 L 353.44,367.40 Q 353.44,357.80 343.84,357.80 L 299.34,357.80 Q 292.48,357.80 292.48,350.94 L 292.48,349.42 Q 292.48,342.56 285.62,342.56 L 238.38,342.56 Q 231.52,342.56 231.52,349.42 L 231.52,350.94 Q 231.52,357.80 224.66,357.80 L 180.16,357.80 Q 170.56,357.80 170.56,367.40 L 170.56,378.68 Q 170.56,388.28 160.96,388.28 L 111.04,388.28 Q 109.60,388.28 109.60,389.72 L 109.60,390.04 Q 109.60,391.48 108.16,391.48 L 54.40,391.48 Q 44.80,391.48 44.80,381.88 Z" fill="url(#caseGrad)" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
-  <rect x="47.9" y="87.2" width="428.2" height="322.1" rx="4" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 3"/>
-  <rect x="301.3" y="88.8" width="28" height="8" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="0.8"/>
-  <text x="315.3" y="84.8" fill="#94a3b8" font-size="8.5" text-anchor="middle">USB-C</text>
+  <path d="M 41.04,149.92 Q 41.04,140.32 50.64,140.32 L 100.23,140.32 Q 101.84,140.32 102.56,138.88 L 102.72,138.56 Q 103.44,137.12 105.05,137.12 L 153.04,137.12 Q 162.64,137.12 163.84,127.60 L 165.28,116.24 Q 166.48,106.72 176.08,106.72 L 213.84,106.72 Q 223.44,106.72 224.82,97.22 L 225.90,89.85 Q 227.28,80.35 236.88,80.35 L 350.07,80.35 Q 357.84,80.35 359.71,87.90 L 360.13,89.57 Q 362.00,97.12 369.77,97.12 L 398.16,97.12 Q 405.84,97.12 407.28,89.57 L 407.60,87.90 Q 409.04,80.35 416.72,80.35 L 476.56,80.35 Q 486.16,80.35 486.16,89.95 L 486.16,406.62 Q 486.16,416.22 476.56,416.22 L 355.60,416.22 Q 346.00,416.22 341.84,407.57 L 322.32,366.89 Q 318.16,358.24 308.56,358.24 L 292.37,358.24 Q 285.52,358.24 283.79,351.62 L 283.41,350.14 Q 281.68,343.52 274.83,343.52 L 248.53,343.52 Q 241.68,343.52 239.95,350.14 L 239.57,351.62 Q 237.84,358.24 230.99,358.24 L 189.20,358.24 Q 179.60,358.24 178.42,367.77 L 176.94,379.75 Q 175.76,389.28 166.16,389.28 L 118.81,389.28 Q 117.20,389.28 116.48,390.72 L 116.32,391.04 Q 115.60,392.48 113.99,392.48 L 50.64,392.48 Q 41.04,392.48 41.04,382.88 Z" fill="url(#caseGrad)" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
+  <path d="M 47.92,152.00 Q 47.92,147.20 52.72,147.20 L 107.11,147.20 Q 108.72,147.20 109.44,145.76 L 109.60,145.44 Q 110.32,144.00 111.93,144.00 L 164.72,144.00 Q 169.52,144.00 170.12,139.24 L 172.76,118.36 Q 173.36,113.60 178.16,113.60 L 225.52,113.60 Q 230.32,113.60 231.01,108.85 L 233.47,91.99 Q 234.16,87.24 238.96,87.24 L 346.16,87.24 Q 350.96,87.24 352.12,91.90 L 353.96,99.34 Q 355.12,104.00 359.92,104.00 L 407.92,104.00 Q 412.72,104.00 413.62,99.29 L 415.02,91.95 Q 415.92,87.24 420.72,87.24 L 474.48,87.24 Q 479.28,87.24 479.28,92.04 L 479.28,404.56 Q 479.28,409.36 474.48,409.36 L 354.80,409.36 Q 350.00,409.36 347.92,405.03 L 324.24,355.69 Q 322.16,351.36 317.36,351.36 L 297.20,351.36 Q 292.40,351.36 291.19,346.72 L 289.77,341.28 Q 288.56,336.64 283.76,336.64 L 239.60,336.64 Q 234.80,336.64 233.59,341.28 L 232.17,346.72 Q 230.96,351.36 226.16,351.36 L 177.52,351.36 Q 172.72,351.36 172.13,356.12 L 169.47,377.64 Q 168.88,382.40 164.08,382.40 L 111.93,382.40 Q 110.32,382.40 109.60,383.84 L 109.44,384.16 Q 108.72,385.60 107.11,385.60 L 52.72,385.60 Q 47.92,385.60 47.92,380.80 Z" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <rect x="301.3" y="83.2" width="28" height="8" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="315.3" y="78.2" fill="#cbd5e1" font-size="8" font-weight="600" text-anchor="middle">USB-C</text>
+  <rect x="232.6" y="88.8" width="14" height="8" rx="2" fill="#ef4444" fill-opacity="0.85" stroke="#fca5a5" stroke-width="0.8"/>
+  <text x="239.6" y="82.8" fill="#fca5a5" font-size="7.5" font-weight="600" text-anchor="middle">SW21 (Reset)</text>
+  <rect x="371.6" y="102.7" width="26" height="9" rx="2" fill="#f97316" fill-opacity="0.85" stroke="#fdba74" stroke-width="0.8"/>
+  <text x="384.6" y="97.2" fill="#fdba74" font-size="7.5" font-weight="600" text-anchor="middle">SW22 (Power)</text>
+  <rect x="345.2" y="349.1" width="18" height="9" rx="2" fill="#e2e8f0" fill-opacity="0.85" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="354.2" y="345.6" fill="#cbd5e1" font-size="7" text-anchor="middle">U1 (Batt)</text>
   <rect x="51.3" y="148.8" width="55.7" height="52.5" rx="5" fill="url(#newKeyGrad)" stroke="#7dd3fc" stroke-width="1.2"/>
   <rect x="55.3" y="152.8" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="79.1" y="174.0" fill="#f0f9ff" font-size="9.5" font-weight="600" text-anchor="middle">SW26</text>
@@ -134,26 +140,47 @@
   <rect x="360.1" y="302.0" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="383.9" y="323.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW20</text>
   <text x="383.9" y="334.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R3C4</text>
+  <g transform="rotate(5 383.9 385.2)">
   <rect x="356.1" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
   <rect x="360.1" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="383.9" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW24</text>
   <text x="383.9" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C3</text>
-  <rect x="417.0" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
-  <rect x="421.0" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
-  <text x="444.9" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW25</text>
-  <text x="444.9" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C4</text>
-  <rect x="416.9" y="144.8" width="56" height="184" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
-  <circle cx="444.9" cy="236.8" r="25" fill="url(#knobGrad)" stroke="#cbd5e1" stroke-width="1.6"/>
-  <circle cx="444.9" cy="236.8" r="18" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 3"/>
-  <line x1="444.9" y1="218.8" x2="444.9" y2="227.8" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
-  <text x="444.9" y="278.8" fill="#e2e8f0" font-size="8.5" font-weight="600" text-anchor="middle">VOL KNOB</text>
-  <text x="444.9" y="289.8" fill="#94a3b8" font-size="7.5" text-anchor="middle">(Click: Mute)</text>
+  </g>
+  <g transform="rotate(6 447.4 385.2)">
+  <rect x="419.6" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="423.6" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  <text x="447.4" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW25</text>
+  <text x="447.4" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C4</text>
+  </g>
+  <rect x="429.0" y="109.9" width="47.5" height="116.0" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.3"/>
+  <rect x="433.0" y="115.9" width="39.5" height="102.0" rx="2" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="452.8" y="165.9" fill="#e2e8f0" font-size="8.5" font-weight="600" text-anchor="middle">LCD</text>
+  <text x="452.8" y="176.9" fill="#94a3b8" font-size="7" text-anchor="middle">14.8x36.2</text>
+  <circle cx="447.4" cy="324.2" r="26" fill="url(#knobGrad)" stroke="#cbd5e1" stroke-width="1.6"/>
+  <circle cx="447.4" cy="324.2" r="19" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="447.4" y1="305.2" x2="447.4" y2="314.2" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+  <text x="447.4" y="327.2" fill="#f8fafc" font-size="7.5" font-weight="600" text-anchor="middle">VOL</text>
+  <text x="447.4" y="360.2" fill="#94a3b8" font-size="7" text-anchor="middle">Click: Mute</text>
+  <circle cx="109.7" cy="233.6" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="109.7" y="220.6" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="262.0" cy="126.1" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="262.0" y="112.1" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="262.0" cy="308.8" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="262.0" y="324.8" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="365.4" cy="384.0" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="341.4" y="398.0" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
   <text x="262.0" y="463.2" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">LEFT HALF</text>
   <!-- RIGHT HALF -->
-  <path d="M 996.80,151.00 Q 996.80,141.40 987.20,141.40 L 933.44,141.40 Q 932.00,141.40 932.00,139.96 L 932.00,139.64 Q 932.00,138.20 930.56,138.20 L 880.64,138.20 Q 871.04,138.20 871.04,128.60 L 871.04,117.32 Q 871.04,107.72 861.44,107.72 L 816.94,107.72 Q 810.08,107.72 810.08,100.86 L 810.08,99.34 Q 810.08,92.48 803.22,92.48 L 758.72,92.48 Q 749.12,92.48 739.52,92.53 L 694.87,92.76 Q 688.16,92.80 688.16,99.51 L 688.16,101.01 Q 688.16,107.72 681.45,107.72 L 633.91,107.72 Q 627.20,107.72 627.20,101.01 L 627.20,99.51 Q 627.20,92.80 620.49,92.80 L 572.00,92.80 Q 562.40,92.80 562.40,102.40 L 562.40,409.16 Q 562.40,418.76 572.00,418.76 L 678.56,418.76 Q 688.16,418.76 688.16,409.16 L 688.16,367.40 Q 688.16,357.80 697.76,357.80 L 742.26,357.80 Q 749.12,357.80 749.12,350.94 L 749.12,349.42 Q 749.12,342.56 755.98,342.56 L 803.22,342.56 Q 810.08,342.56 810.08,349.42 L 810.08,350.94 Q 810.08,357.80 816.94,357.80 L 861.44,357.80 Q 871.04,357.80 871.04,367.40 L 871.04,378.68 Q 871.04,388.28 880.64,388.28 L 930.56,388.28 Q 932.00,388.28 932.00,389.72 L 932.00,390.04 Q 932.00,391.48 933.44,391.48 L 987.20,391.48 Q 996.80,391.48 996.80,381.88 Z" fill="url(#caseGrad)" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
-  <rect x="565.5" y="87.2" width="428.2" height="322.1" rx="4" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 3"/>
-  <rect x="712.3" y="88.8" width="28" height="8" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="0.8"/>
-  <text x="726.3" y="84.8" fill="#94a3b8" font-size="8.5" text-anchor="middle">USB-C</text>
+  <path d="M 1000.56,149.92 Q 1000.56,140.32 990.96,140.32 L 941.37,140.32 Q 939.76,140.32 939.04,138.88 L 938.88,138.56 Q 938.16,137.12 936.55,137.12 L 888.56,137.12 Q 878.96,137.12 877.76,127.60 L 876.32,116.24 Q 875.12,106.72 865.52,106.72 L 827.76,106.72 Q 818.16,106.72 816.78,97.22 L 815.70,89.85 Q 814.32,80.35 804.72,80.35 L 691.53,80.35 Q 683.76,80.35 681.89,87.90 L 681.47,89.57 Q 679.60,97.12 671.83,97.12 L 643.44,97.12 Q 635.76,97.12 634.32,89.57 L 634.00,87.90 Q 632.56,80.35 624.88,80.35 L 565.04,80.35 Q 555.44,80.35 555.44,89.95 L 555.44,406.62 Q 555.44,416.22 565.04,416.22 L 686.00,416.22 Q 695.60,416.22 699.76,407.57 L 719.28,366.89 Q 723.44,358.24 733.04,358.24 L 749.23,358.24 Q 756.08,358.24 757.81,351.62 L 758.19,350.14 Q 759.92,343.52 766.77,343.52 L 793.07,343.52 Q 799.92,343.52 801.65,350.14 L 802.03,351.62 Q 803.76,358.24 810.61,358.24 L 852.40,358.24 Q 862.00,358.24 863.18,367.77 L 864.66,379.75 Q 865.84,389.28 875.44,389.28 L 922.79,389.28 Q 924.40,389.28 925.12,390.72 L 925.28,391.04 Q 926.00,392.48 927.61,392.48 L 990.96,392.48 Q 1000.56,392.48 1000.56,382.88 Z" fill="url(#caseGrad)" stroke="#64748b" stroke-width="2" filter="url(#shadow)"/>
+  <path d="M 993.68,152.00 Q 993.68,147.20 988.88,147.20 L 934.49,147.20 Q 932.88,147.20 932.16,145.76 L 932.00,145.44 Q 931.28,144.00 929.67,144.00 L 876.88,144.00 Q 872.08,144.00 871.48,139.24 L 868.84,118.36 Q 868.24,113.60 863.44,113.60 L 816.08,113.60 Q 811.28,113.60 810.59,108.85 L 808.13,91.99 Q 807.44,87.24 802.64,87.24 L 695.44,87.24 Q 690.64,87.24 689.48,91.90 L 687.64,99.34 Q 686.48,104.00 681.68,104.00 L 633.68,104.00 Q 628.88,104.00 627.98,99.29 L 626.58,91.95 Q 625.68,87.24 620.88,87.24 L 567.12,87.24 Q 562.32,87.24 562.32,92.04 L 562.32,404.56 Q 562.32,409.36 567.12,409.36 L 686.80,409.36 Q 691.60,409.36 693.68,405.03 L 717.36,355.69 Q 719.44,351.36 724.24,351.36 L 744.40,351.36 Q 749.20,351.36 750.41,346.72 L 751.83,341.28 Q 753.04,336.64 757.84,336.64 L 802.00,336.64 Q 806.80,336.64 808.01,341.28 L 809.43,346.72 Q 810.64,351.36 815.44,351.36 L 864.08,351.36 Q 868.88,351.36 869.47,356.12 L 872.13,377.64 Q 872.72,382.40 877.52,382.40 L 929.67,382.40 Q 931.28,382.40 932.00,383.84 L 932.16,384.16 Q 932.88,385.60 934.49,385.60 L 988.88,385.60 Q 993.68,385.60 993.68,380.80 Z" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <rect x="712.3" y="83.2" width="28" height="8" rx="3" fill="#94a3b8" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="726.3" y="78.2" fill="#cbd5e1" font-size="8" font-weight="600" text-anchor="middle">USB-C</text>
+  <rect x="795.0" y="88.8" width="14" height="8" rx="2" fill="#ef4444" fill-opacity="0.85" stroke="#fca5a5" stroke-width="0.8"/>
+  <text x="802.0" y="82.8" fill="#fca5a5" font-size="7.5" font-weight="600" text-anchor="middle">SW21 (Reset)</text>
+  <rect x="644.0" y="102.7" width="26" height="9" rx="2" fill="#f97316" fill-opacity="0.85" stroke="#fdba74" stroke-width="0.8"/>
+  <text x="657.0" y="97.2" fill="#fdba74" font-size="7.5" font-weight="600" text-anchor="middle">SW22 (Power)</text>
+  <rect x="678.4" y="349.1" width="18" height="9" rx="2" fill="#e2e8f0" fill-opacity="0.85" stroke="#94a3b8" stroke-width="0.8"/>
+  <text x="687.4" y="345.6" fill="#cbd5e1" font-size="7" text-anchor="middle">U1 (Batt)</text>
   <rect x="934.6" y="148.8" width="55.7" height="52.5" rx="5" fill="url(#newKeyGrad)" stroke="#7dd3fc" stroke-width="1.2"/>
   <rect x="938.6" y="152.8" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="962.5" y="174.0" fill="#f0f9ff" font-size="9.5" font-weight="600" text-anchor="middle">SW26</text>
@@ -250,35 +277,47 @@
   <rect x="633.8" y="302.0" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="657.7" y="323.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW20</text>
   <text x="657.7" y="334.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R3C4</text>
+  <g transform="rotate(-5 657.7 385.2)">
   <rect x="629.8" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
   <rect x="633.8" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
   <text x="657.7" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW24</text>
   <text x="657.7" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C3</text>
-  <rect x="568.9" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
-  <rect x="572.9" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
-  <text x="596.7" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW25</text>
-  <text x="596.7" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C4</text>
-  <rect x="568.7" y="144.8" width="56" height="184" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.4"/>
-  <line x1="578.7" y1="156.8" x2="578.7" y2="316.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="587.7" y1="156.8" x2="587.7" y2="316.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="596.7" y1="156.8" x2="596.7" y2="316.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="605.7" y1="156.8" x2="605.7" y2="316.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="614.7" y1="156.8" x2="614.7" y2="316.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="164.8" x2="618.7" y2="164.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="176.8" x2="618.7" y2="176.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="188.8" x2="618.7" y2="188.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="200.8" x2="618.7" y2="200.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="212.8" x2="618.7" y2="212.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="224.8" x2="618.7" y2="224.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="236.8" x2="618.7" y2="236.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="248.8" x2="618.7" y2="248.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="260.8" x2="618.7" y2="260.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="272.8" x2="618.7" y2="272.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="284.8" x2="618.7" y2="284.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="296.8" x2="618.7" y2="296.8" stroke="#334155" stroke-width="0.6"/>
-  <line x1="574.7" y1="308.8" x2="618.7" y2="308.8" stroke="#334155" stroke-width="0.6"/>
-  <text x="596.7" y="234.8" fill="#e2e8f0" font-size="9" font-weight="600" text-anchor="middle">TRACKPAD</text>
-  <text x="596.7" y="246.8" fill="#94a3b8" font-size="7.5" text-anchor="middle">MTCH6102</text>
+  </g>
+  <g transform="rotate(-6 594.2 385.2)">
+  <rect x="566.3" y="358.9" width="55.7" height="52.5" rx="5" fill="url(#keyGrad)" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="570.3" y="362.9" width="47.7" height="44.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.8"/>
+  <text x="594.2" y="384.2" fill="#e2e8f0" font-size="9.5" font-weight="600" text-anchor="middle">SW25</text>
+  <text x="594.2" y="395.2" fill="#94a3b8" font-size="7.5" text-anchor="middle">R4C4</text>
+  </g>
+  <rect x="565.0" y="109.9" width="47.5" height="116.0" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.3"/>
+  <rect x="569.0" y="115.9" width="39.5" height="102.0" rx="2" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="588.8" y="165.9" fill="#e2e8f0" font-size="8.5" font-weight="600" text-anchor="middle">LCD</text>
+  <text x="588.8" y="176.9" fill="#94a3b8" font-size="7" text-anchor="middle">14.8x36.2</text>
+  <rect x="565.0" y="240.6" width="47.5" height="100.2" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="574.8" y1="246.6" x2="574.8" y2="334.8" stroke="#334155" stroke-width="0.6"/>
+  <line x1="581.8" y1="246.6" x2="581.8" y2="334.8" stroke="#334155" stroke-width="0.6"/>
+  <line x1="588.8" y1="246.6" x2="588.8" y2="334.8" stroke="#334155" stroke-width="0.6"/>
+  <line x1="595.8" y1="246.6" x2="595.8" y2="334.8" stroke="#334155" stroke-width="0.6"/>
+  <line x1="602.8" y1="246.6" x2="602.8" y2="334.8" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="254.7" x2="607.6" y2="254.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="263.7" x2="607.6" y2="263.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="272.7" x2="607.6" y2="272.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="281.7" x2="607.6" y2="281.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="290.7" x2="607.6" y2="290.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="299.7" x2="607.6" y2="299.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="308.7" x2="607.6" y2="308.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="317.7" x2="607.6" y2="317.7" stroke="#334155" stroke-width="0.6"/>
+  <line x1="570.0" y1="326.7" x2="607.6" y2="326.7" stroke="#334155" stroke-width="0.6"/>
+  <text x="588.8" y="288.7" fill="#e2e8f0" font-size="8" font-weight="600" text-anchor="middle">TRACKPAD</text>
+  <text x="588.8" y="299.7" fill="#94a3b8" font-size="7" text-anchor="middle">MTCH6102</text>
+  <circle cx="931.9" cy="233.6" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="931.9" y="220.6" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="779.6" cy="126.1" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="779.6" y="112.1" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="779.6" cy="308.8" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="779.6" y="324.8" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
+  <circle cx="676.2" cy="384.0" r="8.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="652.2" y="398.0" fill="#fbbf24" font-size="7" font-weight="700" text-anchor="middle">MAG (floor)</text>
   <text x="779.6" y="463.2" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">RIGHT HALF</text>
 
   <!-- Legend -->
@@ -293,4 +332,7 @@
 
   <line x1="698.8" y1="481.2" x2="718.8" y2="481.2" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="724.8" y="485.2" fill="#cbd5e1" font-size="10">Extended PCB</text>
+
+  <circle cx="813.8" cy="481.2" r="4.5" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.1" stroke-dasharray="2 1.5"/>
+  <text x="824.8" y="485.2" fill="#fbbf24" font-size="10">Under-PCB Magnets</text>
 </svg>
