@@ -49,8 +49,8 @@ left_pcb_poly_kicad = [
     [106.20,  47.5000],  // Col 1 -> Col 2
     [107.40,  38.8000],  // Col 2/3 top-left (SW21 reset, SW3, USB1)
     [145.50,  38.8000],  // Col 3 top-right
-    [146.80,  43.2000],  // Col 4 top-left (SW22 power, U2 charger, C3)
-    [164.80,  43.2000],  // Col 4 -> Module bay
+    [146.80,  42.0000],  // Col 4 top-left (SW22 power, U2 charger, C3)
+    [164.80,  42.0000],  // Col 4 -> Module bay
     [165.80,  38.8000],  // Module bay top-left (U4 antenna)
     [186.50,  38.8000],  // Module bay top-right
     [186.50, 139.9240],  // Inner edge (SW25)
@@ -97,11 +97,11 @@ left_holes_pcb = [
 ];
 
 // Top-edge ports and relocated electronics (KiCad PCB coordinates)
-usb_pcb  = [134.35,  43.8300];  // USB1: USB-C receptacle (Col 3 top)
+usb_pcb  = [134.35,  41.4000];  // USB1: HRO TYPE-C-31-M-12 SMD USB-C receptacle (Col 3 top)
 sw21_pcb = [110.70,  41.0075];  // SW21: tactile reset switch (Col 2 top)
-sw22_pcb = [156.00,  46.5000];  // SW22: slide power switch (relocated to Col 4 top)
+sw22_pcb = [156.00,  44.2000];  // SW22: slide power switch (relocated to Col 4 top)
 u2_pcb   = [162.80,  47.0000];  // U2: TP4054 LiPo charger (next to SW22)
-u1_pcb   = [146.50, 122.5000];  // U1: battery JST-PH (relocated between SW19/SW20/SW24)
+function u1_center_pcb(is_right) = [is_right ? 147.5 : 145.5, 120.05];  // U1: battery JST-PH (relocated between SW19/SW20/SW24)
 
 // 4 circular magnets (K&J Magnetics D31-N52: 3/16" x 1/16" = 4.76 x 1.59 mm, Ø5.0 mm pocket)
 // embedded into the bottom case floor BELOW the PCB (zero rim bosses, zero added case size).
@@ -284,12 +284,22 @@ module bottom_case_half(is_right=false) {
         bp = to_cad(battery_bay_center_pcb);
         translate([bp[0] - battery_bay_w/2, bp[1] - battery_bay_l/2, battery_floor_z])
             cube([battery_bay_w, battery_bay_l, 15.0]);
-        // Wire routing channel from bottom of battery bay toward U1 (146.5, 122.5)
-        u1p = to_cad(u1_pcb);
+        // Clear the underside JST courtyard down to the battery floor.
+        intersection() {
+            translate([-25, -25, battery_floor_z]) cube([210, 210, 40]);
+            translate([case_x_min, 0, 0]) rotate([0, -tent_angle, 0])
+                translate([-case_x_min, 0, 0]) {
+                    c = to_cad(u1_center_pcb(is_right));
+                    translate([c[0] - 3.85, c[1] - 4.70, -15])
+                        cube([7.70, 9.40, 19]);
+                }
+        }
+        // Wire routing channel from the battery bay to U1
+        u1p = to_cad(u1_center_pcb(is_right));
         hull() {
             translate([bp[0] - 8.0, bp[1] - battery_bay_l/2 + 2.0, battery_floor_z + 3.0])
                 cylinder(h = 12.0, d = 6.5);
-            translate([u1p[0] + 4.0, u1p[1] + 3.0, battery_floor_z + 3.0])
+            translate([u1p[0], u1p[1] + 4.0, battery_floor_z + 3.0])
                 cylinder(h = 12.0, d = 6.5);
         }
     }
@@ -322,11 +332,11 @@ module pcb_half(is_right=false) {
                     translate([p[0], p[1]]) circle(d = 3.2);
                 }
             }
-        // USB1: USB-C receptacle (Col 3 top)
+        // USB1: HRO TYPE-C-31-M-12 SMD USB-C receptacle (Col 3 top, 8.94 x 7.30 x 3.16 mm)
         up = to_cad(usb_pcb);
         color("Silver")
-        translate([up[0] - 4.5, up[1] - 3.5, 1.0])
-            cube([9.0, 7.3, 3.2]);
+        translate([up[0] - 4.47, up[1] - 3.65, 1.0])
+            cube([8.94, 7.30, 3.16]);
         // SW21: tactile reset switch (red, Col 2 top)
         r1 = to_cad(sw21_pcb);
         color("Crimson")
@@ -338,10 +348,10 @@ module pcb_half(is_right=false) {
         translate([p2[0] - 4.3, p2[1] - 2.2, 1.0])
             cube([8.6, 4.4, 3.0]);
         // U1: battery JST-PH connector (white, tucked between SW19/SW20/SW24)
-        b1 = to_cad(u1_pcb);
+        b1 = to_cad(u1_center_pcb(is_right));
         color("WhiteSmoke")
-        translate([b1[0] - 3.0, b1[1] - 2.2, 1.0])
-            cube([6.0, 4.5, 4.0]);
+        translate([b1[0] - 3.0, b1[1] - 4.0, -4.5])
+            cube([6.0, 8.0, 4.5]);
         // U2: TP4054 LiPo charger IC
         c2 = to_cad(u2_pcb);
         color("DimGray")

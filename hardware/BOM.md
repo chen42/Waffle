@@ -16,7 +16,7 @@ Configured for **JLCPCB Single-Sided Economic PCBA (Front / `F.Cu` Top Side only
 | USB ESD Protection | `SRV05-4` | SOT-23-6 | `C2836319` | 1 | 2 | `D1` |
 | Schottky Diode | `B5819W SL` | SOD-123 | `C8598` | 2 | 4 | `D2`, `D3` |
 | Resettable Fuse | `BSMD0805-075-16V` | 0805 | `C976303` | 1 | 2 | `F1` |
-| USB-C Receptacle | `USB4085-GF-A` | SMD USB-C | `C7095263` | 1 | 2 | `USB1` |
+| USB-C Receptacle | `HRO TYPE-C-31-M-12` | SMD USB-C (16-pin + 4 shell anchors) | `C165948` | 1 | 2 | `USB1` |
 | Module Socket Header | 1.27 mm 2x05 SMD Female | `HDR-SMD_10P-P1.27` | `C54973807` | 2 | 4 | `J2`, `J3` |
 | Reset Button | `TS24CA` (side-actuated) | SMD 2-pin | `C393942` | 1 | 2 | `SW21` |
 | Capacitor 10 uF | `10uF` | 0603 | `C19702` | 4 | 8 | `C1` to `C4` |

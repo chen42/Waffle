@@ -22,7 +22,7 @@ This guide documents the 6-column expansion and Kailh Choc V2 (`PG1353`) migrati
      - Right half: `X = 189.35262 mm` (`C0` is at `170.30262 mm`).
    - **Vertical stagger**: 1.0 mm lower (`+1.0 mm` in KiCad Y) than `C0`.
      - Both halves: `Y = 66.6875, 85.7375, 104.7875, 123.8375 mm`.
-   - **Board outline and GND pour**: `Edge.Cuts` was sculpted into a tight 24-segment key-hugging ergonomic contour on both halves (hugging `Col 5` through `Col 4`, angled outside `SW24`). The power/charger cluster (`SW22`, `U2`, `R5`, `R7`, `R8`, `C3`) sits at the top of `Col 4` (`X = 148 to 163, Y = 46 to 50 mm` left, mirrored right), the battery JST connector (`U1`) sits between `SW19`/`SW20`/`SW24` (`146.5, 122.5 mm`), and 6 interior inter-switch M3 mounting holes replace the old edge holes.
+   - **Board outline and GND pour**: `Edge.Cuts` was sculpted into a tight 24-segment key-hugging ergonomic contour on both halves (hugging `Col 5` through `Col 4`, angled outside `SW24`). The power/charger cluster (`SW22`, `U2`, `R5`, `R7`, `R8`, `C3`) sits at the top of `Col 4` (`X = 148 to 163, Y = 44 to 47 mm` left, mirrored right), the battery JST connector (`U1`) sits between `SW19`/`SW20`/`SW24` (left `144.5, 122.5 mm`, right `101.40262, 122.5 mm`), and 6 interior inter-switch M3 mounting holes replace the old edge holes.
    - **Ergonomic thumb keys**: `SW24` is rotated 5 degrees (`-5` on left, `+5` on right) and `SW25` is shifted 0.8 mm outward and rotated 6 degrees (`-6` on left, `+6` on right).
    - **UUID linkage**: Every switch symbol UUID in `.kicad_sch` matches the footprint `(path "/<uuid>")` in `.kicad_pcb`.
 
@@ -39,13 +39,19 @@ Because all outer castellated pads on `U4` were already assigned, 4 free inner p
 
 Pad `"1"` of each new switch is connected to `GND`; pad `"2"` is connected to its `SW_R{r}C5` net.
 
+## Electrical and mechanical checks
+
+The project symbol library models the Holyiot GPIOs as bidirectional and the SRV05-4 protection pins as passive. The module symbol models RESET as a passive connection to account for its internal pull-up and the reset button to ground. Power flags identify the external ground and SWD supply. [Nordic reset circuit](https://docs.nordicsemi.com/r/bundle/ps_nrf5340/page/chapters/reset/doc/reset.html)
+
+Both halves use the four-pad SMD SlickBug target on the back of the board, under the radio module. Align the probe using the pad markings. The power switch sits at Y = 44.2 mm. The case includes an underside pocket for the battery connector on each half.
+
 ## Required Manual Steps in KiCad 10
 
 Repeat the steps below for both `hardware/waffle_left/waffle_left.kicad_pro` and `hardware/waffle_right/waffle_right.kicad_pro`:
 
 1. **Initialize the KiCad asset submodule (if not already present)**:
    ```bash
-   git submodule update --init hardware/kicad_assets
+   git submodule update --init --recursive hardware/kicad_assets
    ```
 2. **Verify the schematic (ERC)**:
    - Open the `.kicad_sch` file in KiCad 10 Schematic Editor.
@@ -56,12 +62,13 @@ Repeat the steps below for both `hardware/waffle_left/waffle_left.kicad_pro` and
    - Run **Tools -> Update PCB from Schematic (F8)** (with *Re-link footprints to schematic symbols based on their reference designators* unchecked) to verify KiCad reports zero unexpected footprint removals or net mismatches.
 4. **Review completed Choc V2 routing**:
    - All signal and `GND` nets (all 26 switches per half, `USB_D+`/`USB_D-`, `USB_DETECT`, `RESET`, `VSYS`, `VSWD`, `BATT_SENSE`, `Net-(SW22-Pad2)`, and all `GND` planes/pads) are routed around the `5.05 mm` center and `1.60 mm` peg holes, with `F.Cu`/`B.Cu` `GND` zones refilled and saved.
-   - Verified with `kicad-cli pcb drc --refill-zones --all-track-errors`: `0` unconnected items, `0` shorts, `0` solder-mask bridges, `0` hole-clearance violations, `0` copper-edge-clearance violations, and `0` annular-width violations on both `waffle_left.kicad_pcb` and `waffle_right.kicad_pcb`. `C3` sits above `U2` (clear of `SW5`'s `15 x 15 mm` body), and `U1` is mounted on `B.Cu` facing the recessed bottom battery bay (clear of `SW19`/`SW20`/`SW24` switch bodies).
+   - Verified with `kicad-cli pcb drc --schematic-parity --refill-zones --all-track-errors`: `0` DRC errors, `0` unconnected items, `0` schematic parity issues, `0` `hole_to_hole` duplicate vias, `0` `track_dangling` stubs, and `0` `via_dangling` warnings on both `waffle_left.kicad_pcb` and `waffle_right.kicad_pcb`. `C3` sits above `U2` (clear of `SW5`'s `15 x 15 mm` body), and `U1` is mounted on `B.Cu` facing the recessed bottom battery bay (clear of `SW19`/`SW20`/`SW24` switch bodies).
 5. **Order Single-Sided Economic PCBA from JLCPCB**:
-   - Pre-generated production files are ready in `hardware/waffle_left/production/` and `hardware/waffle_right/production/`:
+   - Fabrication and assembly exports are in `hardware/waffle_left/production/` and `hardware/waffle_right/production/`:
      - Gerber + separate PTH/NPTH drill zip: `waffle_left.zip` / `waffle_right.zip`
-     - Single-sided Top (`F.Cu`) BOM: `bom_jlcpcb_front.csv` (13 unique LCSC parts, 25 placements per half)
-     - Single-sided Top (`F.Cu`) CPL: `cpl_jlcpcb_front.csv`
+     - Single-sided Top (`F.Cu`) BOM: `bom_jlcpcb_front.csv` (13 unique LCSC parts, 25 placements per half, using SMD `HRO TYPE-C-31-M-12` / `C165948` for `USB1`)
+     - Single-sided Top (`F.Cu`) CPL: `cpl_jlcpcb_front.csv` (25 `Top` placements matching `bom_jlcpcb_front.csv`)
+     - IPC-D-356 netlist: `netlist.ipc`
    - Choose **PCB Thickness: `1.0 mm`**, **Economic PCBA -> Top Side only**, and visually check component rotation in JLCPCB's 3D/2D Placement Preview (`USB1`, `U2`, `U3`, `D1`, `D2`, `D3`, `Q1`, `SW21`, `J2`, `J3`) before paying.
    - Hand-solder the back-side Choc hotswap sockets (`C5333465`), `U4` (Holyiot 20046), `SW22` (`C20611678`), and `U1` (`C157932`) after arrival.
 6. **Run Design Rules Checker (DRC)**:

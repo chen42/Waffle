@@ -5,6 +5,121 @@
 	(uuid "58d99e01-713d-47ca-b6c6-81eaae849106")
 	(paper "A2")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -221,430 +336,430 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:USB4085-GF-A_C7095263"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "USB"
-				(at 0 22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
+		(symbol "waffle:TYPE-C-31-M-12"
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "USB"
+					(at 0 22.86 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
 					)
 				)
+				(property "Value" "TYPE-C-31-M-12"
+					(at 0 -20.32 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" "waffle:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+					(at 0 -22.86 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
+					(at 0 -25.4 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Manufacturer" "HRO"
+					(at 0 -27.94 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "MPN" "TYPE-C-31-M-12"
+					(at 0 -30.48 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "LCSC Part" "C165948"
+					(at 0 -33.02 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "TYPE-C-31-M-12_0_1"
+					(rectangle
+						(start -8.89 15.24)
+						(end 8.89 -17.78)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+					(circle
+						(center -7.62 13.97)
+						(radius 0.38)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 12.7 0)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 5.08 0)
+						(length 2.54)
+						(name "VBUS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 2.54 0)
+						(length 2.54)
+						(name "CC1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 0 0)
+						(length 2.54)
+						(name "Dp1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 -2.54 0)
+						(length 2.54)
+						(name "Dn1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 -5.08 0)
+						(length 2.54)
+						(name "SBU1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 -7.62 0)
+						(length 2.54)
+						(name "VBUS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A9"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at -11.43 -15.24 0)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "A12"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 -15.24 180)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 -7.62 180)
+						(length 2.54)
+						(name "VBUS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B4"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 -5.08 180)
+						(length 2.54)
+						(name "CC2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B5"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 -2.54 180)
+						(length 2.54)
+						(name "Dp2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B6"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 0 180)
+						(length 2.54)
+						(name "Dn2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B7"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 2.54 180)
+						(length 2.54)
+						(name "SBU2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B8"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 5.08 180)
+						(length 2.54)
+						(name "VBUS"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B9"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 11.43 12.7 180)
+						(length 2.54)
+						(name "GND"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "B12"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin unspecified line
+						(at 0 17.78 270)
+						(length 2.54)
+						(name "S1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "S1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
 			)
-			(property "Value" "USB4085-GF-A_C7095263"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda:USC-C-SMD_USB4085-GF-A"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C7095263.pdf"
-				(at 0 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "GCT"
-				(at 0 -27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "USB4085-GF-A"
-				(at 0 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C7095263"
-				(at 0 -33.02 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB4085-GF-A_C7095263_0_1"
-				(rectangle
-					(start -8.89 15.24)
-					(end 8.89 -17.78)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -7.62 13.97)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 12.7 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 5.08 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 2.54 0)
-					(length 2.54)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 0 0)
-					(length 2.54)
-					(name "Dp1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 -2.54 0)
-					(length 2.54)
-					(name "Dn1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 -5.08 0)
-					(length 2.54)
-					(name "SBU1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 -7.62 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -11.43 -15.24 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 -15.24 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 -7.62 180)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 -5.08 180)
-					(length 2.54)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 -2.54 180)
-					(length 2.54)
-					(name "Dp2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 0 180)
-					(length 2.54)
-					(name "Dn2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 2.54 180)
-					(length 2.54)
-					(name "SBU2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 5.08 180)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 11.43 12.7 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 0 17.78 270)
-					(length 2.54)
-					(name "S1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:Housing_Pad"
 			(pin_numbers
 				(hide yes)
@@ -4707,7 +4822,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda:SRV05-4_C2836319"
+		(symbol "waffle:SRV05-4_C2836319"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5436,7 +5551,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 -10.16 180)
 					(length 5.08)
 					(name "1"
@@ -5454,7 +5569,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 0 180)
 					(length 5.08)
 					(name "2"
@@ -5472,7 +5587,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 16.51 10.16 180)
 					(length 5.08)
 					(name "3"
@@ -5490,7 +5605,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 10.16 0)
 					(length 5.08)
 					(name "4"
@@ -5508,7 +5623,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 0 0)
 					(length 5.08)
 					(name "5"
@@ -5526,7 +5641,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 -10.16 0)
 					(length 5.08)
 					(name "6"
@@ -5933,7 +6048,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "halfr:HOLYIOT-20046-5340"
+		(symbol "waffle:HOLYIOT-20046-5340"
 			(pin_names
 				(offset 1.016)
 			)
@@ -6009,7 +6124,7 @@
 				)
 			)
 			(symbol "HOLYIOT-20046-5340_1_1"
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 35.56 0)
 					(length 2.54)
 					(name "P1.10"
@@ -6063,7 +6178,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -16.51 27.94 0)
 					(length 2.54)
 					(name "RESET"
@@ -6081,7 +6196,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 25.4 0)
 					(length 2.54)
 					(name "P0.28(AIN7)"
@@ -6099,7 +6214,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 22.86 0)
 					(length 2.54)
 					(name "P0.29"
@@ -6117,7 +6232,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 20.32 0)
 					(length 2.54)
 					(name "P0.27(AIN6)"
@@ -6135,7 +6250,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 17.78 0)
 					(length 2.54)
 					(name "P0.26(AIN5)"
@@ -6153,7 +6268,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 15.24 0)
 					(length 2.54)
 					(name "P0.25(AIN4)"
@@ -6171,7 +6286,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 12.7 0)
 					(length 2.54)
 					(name "P0.24"
@@ -6189,7 +6304,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 10.16 0)
 					(length 2.54)
 					(name "P1.08"
@@ -6207,7 +6322,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 7.62 0)
 					(length 2.54)
 					(name "P1.06"
@@ -6225,7 +6340,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 5.08 0)
 					(length 2.54)
 					(name "P1.09"
@@ -6243,7 +6358,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 2.54 0)
 					(length 2.54)
 					(name "P1.07"
@@ -6261,7 +6376,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 0 0)
 					(length 2.54)
 					(name "P1.05"
@@ -6279,7 +6394,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -2.54 0)
 					(length 2.54)
 					(name "P0.23"
@@ -6297,7 +6412,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -5.08 0)
 					(length 2.54)
 					(name "P1.04"
@@ -6315,7 +6430,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -7.62 0)
 					(length 2.54)
 					(name "P0.17"
@@ -6333,7 +6448,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -10.16 0)
 					(length 2.54)
 					(name "P0.16"
@@ -6351,7 +6466,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -12.7 0)
 					(length 2.54)
 					(name "P0.13"
@@ -6369,7 +6484,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -15.24 0)
 					(length 2.54)
 					(name "P0.15"
@@ -6387,7 +6502,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -17.78 0)
 					(length 2.54)
 					(name "P0.14"
@@ -6405,7 +6520,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -20.32 0)
 					(length 2.54)
 					(name "P0.12"
@@ -6423,7 +6538,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -20.32 180)
 					(length 2.54)
 					(name "P0.11"
@@ -6441,7 +6556,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -17.78 180)
 					(length 2.54)
 					(name "P0.10"
@@ -6459,7 +6574,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -15.24 180)
 					(length 2.54)
 					(name "P0.08"
@@ -6477,7 +6592,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -12.7 180)
 					(length 2.54)
 					(name "P0.09"
@@ -6495,7 +6610,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -10.16 180)
 					(length 2.54)
 					(name "P1.03"
@@ -6549,7 +6664,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -2.54 180)
 					(length 2.54)
 					(name "(AIN2)P0.06"
@@ -6567,7 +6682,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 0 180)
 					(length 2.54)
 					(name "P0.02"
@@ -6585,7 +6700,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 2.54 180)
 					(length 2.54)
 					(name "(AIN1)P0.05"
@@ -6603,7 +6718,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 5.08 180)
 					(length 2.54)
 					(name "P1.00"
@@ -6657,7 +6772,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 12.7 180)
 					(length 2.54)
 					(name "P1.15"
@@ -6675,7 +6790,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 15.24 180)
 					(length 2.54)
 					(name "P1.14"
@@ -6693,7 +6808,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 17.78 180)
 					(length 2.54)
 					(name "P1.13"
@@ -6711,7 +6826,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 20.32 180)
 					(length 2.54)
 					(name "P1.12"
@@ -6729,7 +6844,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 22.86 180)
 					(length 2.54)
 					(name "P1.11"
@@ -6747,7 +6862,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 25.4 180)
 					(length 2.54)
 					(name "P0.31"
@@ -6765,7 +6880,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 27.94 180)
 					(length 2.54)
 					(name "P0.32"
@@ -6819,7 +6934,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -27.94 0)
 					(length 2.54)
 					(name "P0.20"
@@ -6837,7 +6952,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -30.48 0)
 					(length 2.54)
 					(name "P0.22"
@@ -6855,7 +6970,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -33.02 0)
 					(length 2.54)
 					(name "P0.18"
@@ -6873,7 +6988,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -35.56 0)
 					(length 2.54)
 					(name "P0.21"
@@ -6891,7 +7006,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -16.51 -38.1 0)
 					(length 2.54)
 					(name "P0.19"
@@ -6909,7 +7024,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -27.94 180)
 					(length 2.54)
 					(name "P1.01"
@@ -6927,7 +7042,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -30.48 180)
 					(length 2.54)
 					(name "(AIN0)P0.04"
@@ -6945,7 +7060,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -33.02 180)
 					(length 2.54)
 					(name "P0.03"
@@ -6963,7 +7078,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -35.56 180)
 					(length 2.54)
 					(name "(AIN3)P0.07"
@@ -6981,7 +7096,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 17.78 -38.1 180)
 					(length 2.54)
 					(name "P1.02"
@@ -11313,7 +11428,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "151f74bb-db70-4ce1-9b7d-32e797329da7")
@@ -11551,7 +11666,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1acd619a-38e2-4b7c-b785-db695e59f484")
@@ -11575,7 +11690,7 @@
 				)
 			)
 		)
-		(property "Footprint" "slick_bug_target:SlickBug_Target_V1"
+		(property "Footprint" "slick_bug_target:SlickBug_Target_V1_SMD"
 			(at 499.11 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -11637,7 +11752,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1dd63a93-72ad-4724-a272-2611382ef73c")
@@ -11985,7 +12100,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2160c6af-3aa8-4515-ba15-daaf8c2f12dc")
@@ -12352,12 +12467,12 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:USB4085-GF-A_C7095263")
+		(lib_id "waffle:TYPE-C-31-M-12")
 		(at 323.85 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12373,7 +12488,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4085-GF-A_C7095263"
+		(property "Value" "TYPE-C-31-M-12"
 			(at 323.85 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12383,7 +12498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda:USC-C-SMD_USB4085-GF-A"
+		(property "Footprint" "waffle:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 323.85 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -12394,7 +12509,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7095263.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
 			(at 323.85 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -12416,7 +12531,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GCT"
+		(property "Manufacturer" "HRO"
 			(at 323.85 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -12427,7 +12542,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB4085-GF-A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 323.85 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12438,7 +12553,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7095263"
+		(property "LCSC Part" "C165948"
 			(at 323.85 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13478,7 +13593,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "335cf85b-c591-4338-a5aa-0a19f016def3")
@@ -13558,7 +13673,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35b06c8d-8d54-43ae-bbe0-740da512520d")
@@ -14370,14 +14485,14 @@
 		)
 	)
 	(symbol
-		(lib_id "halfr:HOLYIOT-20046-5340")
+		(lib_id "waffle:HOLYIOT-20046-5340")
 		(at 69.85 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c67723a-b7d7-4d35-bec9-670d6067ae85")
@@ -15041,7 +15156,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54e6f87a-defd-4416-be60-1001c5d5e15c")
@@ -15544,7 +15659,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda:SRV05-4_C2836319")
+		(lib_id "waffle:SRV05-4_C2836319")
 		(at 421.64 74.93 270)
 		(unit 1)
 		(body_style 1)
@@ -16171,7 +16286,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "603a95a7-f175-4050-8ba0-8d4545dd7be2")
@@ -16677,7 +16792,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "699976f2-2885-46eb-94ab-15ef2869d185")
@@ -17187,7 +17302,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78adcdc8-bfcc-4557-b8e7-8ed4a00a2a99")
@@ -17835,7 +17950,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8788c6fa-58f7-4936-9845-e4db512f0be2")
@@ -17915,7 +18030,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c0562a4-8535-4203-9da9-85b0cfcf376b")
@@ -17993,9 +18108,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c8b17a2-e9d5-46a9-88e3-a08c4d735efb")
@@ -18190,7 +18305,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ceea42d-9aa6-43d8-b4c4-28fafbfa9908")
@@ -18269,7 +18384,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d304c93-6c6f-4f12-9d56-fade0faa0ad6")
@@ -18980,7 +19095,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "985176f2-9fb5-461a-9c61-3d1c1a5bb242")
@@ -19304,7 +19419,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af3df342-b0d0-48a6-bc44-4efb2c545030")
@@ -19686,7 +19801,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5d75f90-b69f-4186-b002-ef137d07de3a")
@@ -19766,7 +19881,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf058e38-489d-4225-87b3-ca51cbc52480")
@@ -20272,7 +20387,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccef9dd0-eb58-49a7-86ce-12219ca45c79")
@@ -20632,7 +20747,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0f5cf01-36aa-4b20-8061-4957d0df6524")
@@ -20868,9 +20983,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d45b776d-3c14-4931-acee-6cf654ad45d2")
@@ -21456,7 +21571,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dec56c55-5980-4237-a4e2-9bc277aeab62")
@@ -21536,7 +21651,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0f69514-8e4f-488b-a100-03b08eb3b847")
@@ -21884,7 +21999,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4c2861b-0529-4aff-81e5-a281116d5d01")
@@ -22200,7 +22315,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7d737dd-c0c4-427a-b717-4f368182e639")
@@ -22280,7 +22395,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9917c8f-fcd3-40a1-b943-da9df90dba38")
@@ -22800,7 +22915,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "657ebaaa-d254-4c07-87f5-b8f4e5a21790")
@@ -23007,7 +23122,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8604237-e8c7-4bfb-8b91-0de305a4bcbe")
@@ -23214,7 +23329,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc3afeda-8a2d-424b-8fb2-6299fb69f706")
@@ -23421,7 +23536,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d6ea308-3bb2-4bd8-94cb-1173fdbbf881")
@@ -23540,6 +23655,30 @@
 				(justify left)
 			)
 		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 200.66 193.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid "43ec4e7b-178f-4254-9471-8babf704b09f")
+		(property "Reference" "#FLG01" (at 200.66 190.50 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 200.66 189.23 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "e41bd26e-66fb-4a26-9bc5-397fb286a407"))
+		(instances (project "waffle_left" (path "/58d99e01-713d-47ca-b6c6-81eaae849106" (reference "#FLG01") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 532.13 262.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid "6b84b74b-0217-496d-b8af-97f21eb76f02")
+		(property "Reference" "#FLG02" (at 532.13 260.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 532.13 259.08 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "856c0e60-bd71-457b-a6f2-d67bcff02de6"))
+		(instances (project "waffle_left" (path "/58d99e01-713d-47ca-b6c6-81eaae849106" (reference "#FLG02") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"
