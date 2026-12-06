@@ -56,7 +56,7 @@ Repeat the steps below for both `hardware/waffle_left/waffle_left.kicad_pro` and
    - Run **Tools -> Update PCB from Schematic (F8)** (with *Re-link footprints to schematic symbols based on their reference designators* unchecked) to verify KiCad reports zero unexpected footprint removals or net mismatches.
 4. **Review completed Choc V2 routing**:
    - All signal and `GND` nets (all 26 switches per half, `USB_D+`/`USB_D-`, `USB_DETECT`, `RESET`, `VSYS`, `VSWD`, `BATT_SENSE`, `Net-(SW22-Pad2)`, and all `GND` planes/pads) are routed around the `5.05 mm` center and `1.60 mm` peg holes, with `F.Cu`/`B.Cu` `GND` zones refilled and saved.
-   - Verified with `kicad-cli pcb drc --refill-zones`: `0` unconnected items, `0` shorts, `0` solder-mask bridges, and `0` hole-clearance violations on both `waffle_left.kicad_pcb` and `waffle_right.kicad_pcb`.
+   - Verified with `kicad-cli pcb drc --refill-zones --all-track-errors`: `0` unconnected items, `0` shorts, `0` solder-mask bridges, `0` hole-clearance violations, `0` copper-edge-clearance violations, and `0` annular-width violations on both `waffle_left.kicad_pcb` and `waffle_right.kicad_pcb`. `C3` sits above `U2` (clear of `SW5`'s `15 x 15 mm` body), and `U1` is mounted on `B.Cu` facing the recessed bottom battery bay (clear of `SW19`/`SW20`/`SW24` switch bodies).
 5. **Order Single-Sided Economic PCBA from JLCPCB**:
    - Pre-generated production files are ready in `hardware/waffle_left/production/` and `hardware/waffle_right/production/`:
      - Gerber + separate PTH/NPTH drill zip: `waffle_left.zip` / `waffle_right.zip`

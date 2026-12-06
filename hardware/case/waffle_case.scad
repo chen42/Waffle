@@ -29,31 +29,31 @@ cavity_h = 4.2;            // Internal height for 1.0mm PCB + Choc sockets + LiP
 top_wall_h = 3.2;          // Top shell skirt height
 tent_rise = 10.0;          // Inside edge sits 10 mm taller than outside edge
 case_x_min = -2.15;        // Approximate outside X in OpenSCAD coords
-case_x_max = 136.95;       // Approximate inside X in OpenSCAD coords
-tent_angle = atan2(tent_rise, case_x_max - case_x_min); // ~4.11 deg
+case_x_max = 138.65;       // Approximate inside X in OpenSCAD coords
+tent_angle = atan2(tent_rise, case_x_max - case_x_min); // ~4.06 deg
 
 // --- Coordinate helper ---
 // Converts KiCad PCB coordinates (Y-down) into OpenSCAD 2D coordinates (Y-up).
-pcb_x0 = 50.80;
+pcb_x0 = 50.00;
 pcb_y0 = 143.00;
 function to_cad(pt) = [pt[0] - pcb_x0, pcb_y0 - pt[1]];
 
 // --- Tight key-hugging PCB Edge.Cuts polygon (KiCad coordinates, mm) ---
 // Matches hardware/waffle_left/waffle_left.kicad_pcb exactly (mirrored for right half).
 left_pcb_poly_kicad = [
-    [ 50.80,  58.0000],  // Col 5 top-left (SW26)
+    [ 50.00,  58.0000],  // Col 5 top-left (SW26)
     [ 69.80,  58.0000],  // Col 5 -> Col 0
     [ 70.30,  57.0000],  // Col 0 top-left (SW1)
-    [ 88.80,  57.0000],  // Col 0 -> Col 1
-    [ 90.00,  47.5000],  // Col 1 top-left (SW2)
-    [107.80,  47.5000],  // Col 1 -> Col 2
-    [109.00,  39.2615],  // Col 2/3 top-left (SW21 reset, SW3, USB1)
-    [145.50,  39.2615],  // Col 3 top-right
-    [146.80,  44.5000],  // Col 4 top-left (SW22 power, U2 charger)
-    [164.80,  44.5000],  // Col 4 -> Module bay
-    [165.80,  39.2615],  // Module bay top-left (U4 antenna)
-    [185.60,  39.2615],  // Module bay top-right
-    [185.60, 139.9240],  // Inner edge (SW25)
+    [ 86.80,  57.0000],  // Col 0 -> Col 1
+    [ 88.00,  47.5000],  // Col 1 top-left (SW2)
+    [106.20,  47.5000],  // Col 1 -> Col 2
+    [107.40,  38.8000],  // Col 2/3 top-left (SW21 reset, SW3, USB1)
+    [145.50,  38.8000],  // Col 3 top-right
+    [146.80,  43.2000],  // Col 4 top-left (SW22 power, U2 charger, C3)
+    [164.80,  43.2000],  // Col 4 -> Module bay
+    [165.80,  38.8000],  // Module bay top-left (U4 antenna)
+    [186.50,  38.8000],  // Module bay top-right
+    [186.50, 139.9240],  // Inner edge (SW25)
     [145.20, 139.9240],  // Bottom under SW25 & SW24
     [136.50, 121.8000],  // Angled transition outside SW24
     [127.20, 121.8000],  // Col 3 bottom-left (SW19)
@@ -64,7 +64,7 @@ left_pcb_poly_kicad = [
     [ 88.60, 131.5000],  // Col 0 bottom-right (SW16)
     [ 70.30, 131.5000],  // Col 0 -> Col 5
     [ 69.80, 132.5000],  // Col 5 bottom-right (SW29)
-    [ 50.80, 132.5000]   // Col 5 bottom-left
+    [ 50.00, 132.5000]   // Col 5 bottom-left
 ];
 
 // --- Left half key centers & rotations (KiCad coordinates, mm; deg_cw > 0 is clockwise) ---
@@ -89,8 +89,8 @@ left_keys_pcb = [
 // 6 interior M3 mounting holes (matching PCB Edge.Cuts circles, zero edge bulge)
 left_holes_pcb = [
     [ 70.075, 113.810],
-    [107.350,  65.699],
-    [107.350, 103.799],
+    [109.000,  79.600],
+    [109.000,  98.650],
     [146.275,  65.699],
     [146.275, 103.799],
     [168.143, 120.031]

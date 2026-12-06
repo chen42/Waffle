@@ -31,7 +31,7 @@ Configured for **JLCPCB Single-Sided Economic PCBA (Front / `F.Cu` Top Side only
 | Hotswap Sockets | Kailh Choc (`CPG135001S30`, Choc v1/v2) | `B.Cu` SMD | `C5333465` *(LCSC / Typeractive / Taobao)* | 26 | 52 | `SW1` to `SW20`, `SW24` to `SW29` |
 | MCU Module | Holyiot 20046 (nRF5340) | `F.Cu` Castellated + 4 THT inner pads | *(AliExpress / Taobao: Holyiot Official)* | 1 | 2 | `U4` |
 | Power Slide Switch | `MK-12D13G4-B` | `F.Cu` THT | `C20611678` | 1 | 2 | `SW22` |
-| Battery Connector | `S2B-PH-K-S-GW` (JST-PH 2.0 mm) | `F.Cu` THT | `C157932` | 1 | 2 | `U1` |
+| Battery Connector | `S2B-PH-K-S-GW` (JST-PH 2.0 mm) | `B.Cu` THT *(mounted on bottom facing battery bay)* | `C157932` | 1 | 2 | `U1` |
 
 *(No-populate board features: `J1` SWD SlickBug target pads, `J4` 1x04 header footprint, `N1` housing pad.)*
 
